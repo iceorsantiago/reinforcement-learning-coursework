@@ -1,0 +1,9 @@
+langchain-core>=1.8
+langchain-ollama>=1.2
+langgraph>=1.2
+pydantic>=2.10
+opencv-python-headless>=4.10
+pillow>=11
+numpy>=2.0
+streamlit>=1.59
+filelock>=3

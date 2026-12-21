@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+rl-dqn-project/results/quick/
+rl-dqn-project/results/*_quick/
+rl-dqn-project/results/tier*/
+rl-dqn-project/results/logs/
+labs/**/results/q_table.npy
+labs/**/expanded_results/q_table.npy
+labs/**/rewards.csv
+stackscout/memory.json
+stackscout/memory.json.lock
+stackscout/data/
